@@ -1,14 +1,14 @@
 Welcome to the vmware-swingline wiki!
-# Purpose
+## Purpose
 Swingline helps you spend less time on log search and more time on log review. VMware vSphere storage performance issues require reviewing multiple ESXi host's log bundles, correlating events, and educating both customer and vendors. We need an automated method to accelerate review, generate results suitable for collaboration, and do quick statistical analysis. Swingline!
 
-# Requirements
+## Requirements
 Swingline works with Python 2.6.x and should work with Python 2.7.x on Linux.<br>
 Use pip to install Python modules [Dataset](https://dataset.readthedocs.org/en/latest/# # ), [XlsxWriter](https://dataset.readthedocs.org/en/latest/) and argparse.
 
-# Usage
+## Usage
 swingline.py [-h] [-e [{all,default,none,csv,json,xlsx,summary}]] [-b [BUNDLE_DIR]] [-r [RPT_DIR]] [-t [TMP_DIR]] [-l [LOG_DIR]] [-v] [-s] [-q] [--version]<br><br>
-## optional arguments:<br>
+### optional arguments:<br>
 -h, --help            show this help message and exit<br>
 -e , --export [{all,default,none,csv,json,xlsx,summary}] : export report(s) in specified format - default is XLSX and Summary<br>
 -b , --bundle_dir [BUNDLE_DIR] : vm-support bundle extracted directory - default is cwd<br>
